@@ -1,1 +1,1 @@
-<a href="https://git-wrapped.com/2026/wiiiimm"> <picture> <source media="(max-width: 600px)" srcset="./wrapped-2026-tall.svg"> <img src="./wrapped-2026-wide.svg" width="100%" alt="@wiiiimm's GitHub Wrapped 2026: 7,861 contributions, top 0.5%, 114-day streak, TypeScript, Super Saiyan"> </picture> </a>
+[![@wiiiimm's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=wiiiimm&theme=0)](https://git-wrapped.com/2026/wiiiimm)
