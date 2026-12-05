@@ -1,1 +1,3 @@
-[![@wiiiimm's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=wiiiimm&theme=0)](https://git-wrapped.com/2026/wiiiimm)
+<p align="center">
+  <img src="./wiiiimm-bbs.svg" width="100%" alt="wiiiimm, in BBS-style ANSI block letters">
+</p>
